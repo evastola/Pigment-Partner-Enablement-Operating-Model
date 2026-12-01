@@ -181,6 +181,12 @@ details.more[open]>*:not(summary){animation:in .35s ease}
 #why details.more summary:hover{border-color:#8FB1FF}
 #why details.more summary:before{color:#8FB1FF}
 #why details.more[open] summary{border-color:#8FB1FF;color:#8FB1FF}
+.g small{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.g.d small{color:var(--ok)}
+.tip{font-size:13.5px;line-height:1.7;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:10px;margin:8px 0}
+.leg i.dash{background:none;border-top:2px dashed var(--mute);height:0;width:16px}
+.gnote{font-size:12.5px;color:var(--mute);margin:6px 2px 0}
+.chartbox svg{display:block;overflow:visible}
 </style>
 </head>
 <body>
@@ -191,7 +197,7 @@ details.more[open]>*:not(summary){animation:in .35s ease}
    <a href="https://www.pigment.com/" target="_blank" rel="noopener" style="display:flex"><img class="logo" src="data:image/png;base64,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" alt="Pigment"></a>
    <span class="pill">Illustrative Operating Model &ndash; Built from Public Information</span>
   </div>
-  <nav><a href="#plan">The plan</a><a href="#learn">1 Learn</a><a href="#certify">2 Certify + Catalyst</a><a href="#sell">3 Sell together</a><a href="#prove">4 Prove it</a><a href="#d90">First 90 days</a></nav>
+  <nav><a href="#plan">The plan</a><a href="#learn">1 Demo</a><a href="#certify">2 Certify + Catalyst</a><a href="#sell">3 Sell together</a><a href="#prove">4 Prove it</a><a href="#d90">First 90 days</a></nav>
  </div>
 </header>
 
@@ -199,13 +205,13 @@ details.more[open]>*:not(summary){animation:in .35s ease}
 <div class="hero">
  <div class="eye">Senior Manager, Partner Enablement</div>
  <h1>When partners win, <span class="gr">Pigment wins</span></h1>
- <p class="lead">Partners deliver nearly 90% of Pigment implementations, and that ecosystem grew almost 30% in a year. This is my plan to turn that ecosystem into Pigment's strongest advocates: skilled, certified, selling together, and helping customers use more of the platform. Four moves. Each one is a working model you can click.</p>
+ <p class="lead">Partners deliver nearly 90% of Pigment implementations, and the ecosystem grew almost 30% in a year. When partners deliver well and sell alongside your teams, Pigment grows. Here is how I would build that program in four moves. Each one is a working model you can click.</p>
  <div class="btns"><a class="btn pri" href="#plan">See the plan</a><a class="btn" href="#learn">Try the Partner Demo Studio</a></div>
  <div class="tldr"><span class="tlh">In 30 seconds</span>
   <div class="tl3">
-   <div><i>1</i><p><b>The shift.</b> Partner enablement moves from ad-hoc training to a repeatable GTM operating system.</p></div>
+   <div><i>1</i><p><b>The shift.</b> Treat partner enablement as a system with owners, rules, and numbers, not a set of training sessions.</p></div>
    <div><i>2</i><p><b>The proof.</b> 1,800+ users enabled. CRM adoption from 30% to 80%. 430+ external partners and clients onboarded. Training moved on-demand, with AI self-service.</p></div>
-   <div><i>3</i><p><b>The outcome.</b> Faster partner ramp, protected co-sell pipeline, fewer delivery bottlenecks.</p></div>
+   <div><i>3</i><p><b>The outcome.</b> Partners ramp faster, co-sell deals are protected, and delivery quality holds as the program scales.</p></div>
   </div></div>
  <div class="stats">
   <div class="st"><b>~90%</b><span>of implementations are partner-led</span></div>
@@ -217,41 +223,41 @@ details.more[open]>*:not(summary){animation:in .35s ease}
 
 <section id="plan">
  <span class="tag"><b style="background:var(--blue)"></b>The plan</span>
- <h2>Four moves to a partner program where everyone grows</h2>
- <p class="lead">The Pigment Partner Network sets the tiers. This plan builds the enablement underneath them, so partners succeed, customers use more of the platform, and Pigment grows with both.</p>
+ <h2>Four moves: demo, certify, sell, prove</h2>
+ <p class="lead">The Partner Network sets the tiers. I would build the enablement under them: how partners learn, get certified, sell with Pigment, and show results.</p>
  <div class="plan">
-  <a href="#learn" class="pc c1"><i>1</i><h3>Partners demo the customer's case</h3><p>Custom sandbox demos and short role-based paths replace slide decks.</p><span>Try it &rarr;</span></a>
-  <a href="#certify" class="pc c2"><i>2</i><h3>Certify and stay current</h3><p>A badge gates staffing. Catalyst, the Community, and Academy keep partners ahead of each release.</p><span>Try it &rarr;</span></a>
-  <a href="#sell" class="pc c3"><i>3</i><h3>Sell and run together</h3><p>One deal plan, one intake queue, clear owners. AI clears the inbox.</p><span>Try it &rarr;</span></a>
+  <a href="#learn" class="pc c1"><i>1</i><h3>Partners demo the customer's case</h3><p>Sandbox demos built around the customer's own use case, not slide decks.</p><span>Try it &rarr;</span></a>
+  <a href="#certify" class="pc c2"><i>2</i><h3>Certify and stay current</h3><p>Role-based certification, with a gate before staffing. Catalyst, the Community, and Academy keep partners current.</p><span>Try it &rarr;</span></a>
+  <a href="#sell" class="pc c3"><i>3</i><h3>Sell and run together</h3><p>One deal plan, one intake queue, clear owners. AI helps sort the inbox.</p><span>Try it &rarr;</span></a>
   <a href="#prove" class="pc c4"><i>4</i><h3>Prove it with revenue</h3><p>Tiers and recognition follow pipeline, live-deal certifications, and go-lives.</p><span>Try it &rarr;</span></a>
  </div>
- <div class="strip"><b>Why this holds up:</b> AI agents ship often. Tiers and regions grow. The global team stays lean. So the program updates with each release, not each quarter.</div>
+ <div class="strip"><b>Why it has to be a system:</b> Pigment ships AI fast, partners and regions keep growing, and the global team stays lean. A system keeps up. Training sessions don't.</div>
  <div class="eco"><span class="tlh">Who this serves today</span>
   <div><b>Consulting and advisory</b><span class="tag2">Deloitte</span><span class="tag2">PwC</span><span class="tag2">BearingPoint</span><span class="tag2">QueBIT</span><span class="tag2">Keyrus</span><span class="tag2">AegisAdvise</span><span class="tag2">Slalom</span></div>
   <div><b>Technology</b><span class="tag2">Google</span><span class="tag2">Workiva</span></div>
   <p class="cap">Names from Pigment's Partner Network page and newsroom. Pigment groups partners as Consulting Partners and Advisory Partners. Deloitte was named Global Partner of the Year in 2026, for the second year.</p></div>
- <details class="more"><summary>What I see under the surface: hidden problems and opportunities</summary>
+ <details class="more"><summary>Hypotheses I would test in the first 30 days</summary>
+  <p class="sub" style="margin:12px 0 0">From the outside I can only guess. These are the questions I would check against your data first.</p>
   <div class="grid">
-   <div class="card"><div class="n">PROBLEM</div><p>Partners grow faster than their certified benches, so quality can dilute.</p><div class="n" style="color:var(--ok);margin-top:8px">MY FIX</div><p>Gate staffing on certification. See Move 2.</p></div>
-   <div class="card"><div class="n">PROBLEM</div><p>AI releases outrun partner skills.</p><div class="n" style="color:var(--ok);margin-top:8px">MY FIX</div><p>A release-to-partner-ready clock with a 7-day target.</p></div>
-   <div class="card"><div class="n">PROBLEM</div><p>Sourced and influenced pipeline get argued over.</p><div class="n" style="color:var(--ok);margin-top:8px">MY FIX</div><p>One definition, agreed with Sales and Alliances before any dashboard.</p></div>
-   <div class="card"><div class="n">PROBLEM</div><p>Signed deals stall because the certified bench is too thin to staff them.</p><div class="n" style="color:var(--ok);margin-top:8px">MY FIX</div><p>Track certified modelers per partner against pipeline.</p></div>
-   <div class="card"><div class="n">PROBLEM</div><p>Lessons from live projects never reach the curriculum.</p><div class="n" style="color:var(--ok);margin-top:8px">MY FIX</div><p>Feed Professional Services findings into certification every quarter.</p></div>
-   <div class="card"><div class="n">PROBLEM</div><p>Regions solve the same problem twice.</p><div class="n" style="color:var(--ok);margin-top:8px">MY FIX</div><p>Global core, local flex. See Move 3.</p></div>
-   <div class="card" style="border-top:3px solid var(--yel)"><div class="n" style="color:#B07A00">OPPORTUNITY</div><p>Use-case plays, such as financial consolidation and supply chain planning, give partners new reasons to expand accounts.</p></div>
-   <div class="card" style="border-top:3px solid var(--yel)"><div class="n" style="color:#B07A00">OPPORTUNITY</div><p>Tech partners and ISVs: joint solutions that partners can sell and deliver together.</p></div>
-   <div class="card" style="border-top:3px solid var(--yel)"><div class="n" style="color:#B07A00">OPPORTUNITY</div><p>Partner-co-presented customer stories at Catalyst turn delivery wins into advocacy.</p></div>
+   <div class="card"><div class="n">HYPOTHESIS</div><p>Partners may be growing faster than their certified benches.</p><div class="n" style="color:var(--ok);margin-top:8px">HOW I WOULD TEST IT</div><p>Compare certified modelers per partner with open pipeline. If true, gate staffing on certification.</p></div>
+   <div class="card"><div class="n">HYPOTHESIS</div><p>AI releases may outrun partner skills.</p><div class="n" style="color:var(--ok);margin-top:8px">HOW I WOULD TEST IT</div><p>Measure days from release to partners ready. If true, set a 7-day target and brief Enablement earlier.</p></div>
+   <div class="card"><div class="n">HYPOTHESIS</div><p>Sales and Alliances may define sourced and influenced pipeline differently.</p><div class="n" style="color:var(--ok);margin-top:8px">HOW I WOULD TEST IT</div><p>Ask both teams for their definition. If they differ, agree one before any dashboard.</p></div>
+   <div class="card"><div class="n">HYPOTHESIS</div><p>Some signed deals may wait on certified staff.</p><div class="n" style="color:var(--ok);margin-top:8px">HOW I WOULD TEST IT</div><p>Look at signed-to-kickoff time by partner. If true, track certified bench against pipeline monthly.</p></div>
+   <div class="card"><div class="n">HYPOTHESIS</div><p>Lessons from live projects may not reach the curriculum.</p><div class="n" style="color:var(--ok);margin-top:8px">HOW I WOULD TEST IT</div><p>Ask Professional Services what partners get wrong most. If true, feed findings into certification each quarter.</p></div>
+   <div class="card"><div class="n">HYPOTHESIS</div><p>NAMER and EMEA may be solving the same problem twice.</p><div class="n" style="color:var(--ok);margin-top:8px">HOW I WOULD TEST IT</div><p>Compare two quarters of requests from both regions. If true, set one global core with local flex.</p></div>
+   <div class="card" style="border-top:3px solid var(--yel)"><div class="n" style="color:#B07A00">WORTH EXPLORING</div><p>Use-case plays, such as financial consolidation and supply chain planning, could give partners new reasons to expand accounts.</p></div>
+   <div class="card" style="border-top:3px solid var(--yel)"><div class="n" style="color:#B07A00">WORTH EXPLORING</div><p>Tech partners and ISVs could build joint solutions that partners sell and deliver together.</p></div>
+   <div class="card" style="border-top:3px solid var(--yel)"><div class="n" style="color:#B07A00">WORTH EXPLORING</div><p>Partner-co-presented customer stories at Catalyst could turn delivery wins into advocacy.</p></div>
   </div>
  </details>
 </section>
 
 <section id="learn">
  <div class="sh"><span class="big">1</span><div><span class="tag"><b style="background:var(--blue)"></b>Move 1</span><h2>Partners demo on the customer's own use case</h2>
- <p class="lead">A generic demo wins no one. Partners should walk into the room with a Pigment model built around the customer's own use case, data, and goals, and ramp in weeks, not months.</p></div></div>
+ <p class="lead">A generic demo rarely wins. I want partners to walk in with a Pigment model built around the customer's use case, data, and goals, and to get there in weeks, not months.</p></div></div>
  <div class="lab">
-  <div class="tabs2" data-g="learn"><button class="on" data-p="a">Custom Demo Studio</button><button data-p="b">Ramp builder</button></div>
   <div class="pn on" data-g="learn" data-p="a">
-   <p class="sub">Describe the customer's case. The studio reads your words, picks the planning area, and builds a blueprint, a live sandbox model, and a demo script around it.</p>
+   <p class="sub">Type the customer's case. The studio picks the planning area from your words and builds a blueprint, a sample model you can change, and a demo script.</p>
    <div class="two">
     <div>
      <span class="lbl" style="margin-top:0">Customer (optional)</span>
@@ -271,11 +277,12 @@ details.more[open]>*:not(summary){animation:in .35s ease}
    <div class="pn on" data-g="studio" data-p="a"><div class="three" id="dbp"></div></div>
    <div class="pn" data-g="studio" data-p="b">
     <p class="sub">A working sample model for this planning area. Pick a scenario and move the drivers. The chart and results recompute.</p>
-    <div class="chips" id="dsc"></div>
+    <span class="lbl" style="margin-top:0">Time horizon (starts January 2027)</span><div class="chips" id="dhz"></div>
+    <span class="lbl">Scenario</span><div class="chips" id="dsc"></div>
     <div id="dsl"></div>
     <div class="chartbox" id="dch"></div>
     <div class="meters" id="dk"></div>
-    <p class="sub" style="margin:10px 0 0">Sample numbers for illustration. A real build would use the customer's data.</p>
+    <p class="sub" style="margin:10px 0 0">The boxes above add up everything in the chart. Sample numbers for illustration. A real build would use the customer's data.</p>
    </div>
    <div class="pn" data-g="studio" data-p="c"><div class="pr" id="dpitch"></div><div class="three" style="margin-top:12px" id="dsteps"></div></div>
    <div class="btns" style="margin-top:14px"><button class="go" id="drs">Reset studio</button></div>
@@ -287,29 +294,20 @@ details.more[open]>*:not(summary){animation:in .35s ease}
     </div>
    </details>
   </div>
-  <div class="pn" data-g="learn" data-p="b">
-   <p class="sub">Pick who is ramping. Tick items as they finish. The projected first-deal date moves.</p>
-   <span class="lbl" style="margin-top:0">Partner type</span><div class="chips" id="rt"></div>
-   <span class="lbl">Role</span><div class="chips" id="rr"></div>
-   <span class="lbl">Starting point</span><div class="chips" id="rsp"></div>
-   <div class="two" style="grid-template-columns:2fr 1fr;align-items:start">
-    <div id="rl"></div>
-    <div class="m"><b id="rd">0 days</b><span>Projected time-to-first-deal (illustrative)</span><div class="meter"><i id="rb"></i></div><span class="cap" id="rc">0 of 8 done</span><span class="cap" id="rnx" style="display:block;margin-top:8px;color:var(--ink)"></span></div>
-   </div>
-   <div class="btns" style="margin-top:6px"><button class="go" id="rrs">Reset ramp</button></div>
-  </div>
  </div>
 </section>
 
 <section id="certify">
  <div class="sh"><span class="big">2</span><div><span class="tag"><b style="background:var(--red)"></b>Move 2</span><h2>Certify and stay current</h2>
- <p class="lead">A badge should mean a consultant can build well on a live project. A release is not done until partners can build on it. Catalyst, the Pigment Community, and Academy updates keep partners ahead of every release, and make them advocates for it. Open the third tab.</p></div></div>
+ <p class="lead">A badge should mean a consultant can build well on a live project. A release is not done until partners can build on it. Catalyst, the Pigment Community, and Academy updates keep partners current, and make them advocates.</p></div></div>
  <div class="lab">
-  <div class="tabs2" data-g="cert"><button class="on" data-p="a">Badge-to-delivery gate</button><button data-p="b">Release clock</button><button data-p="c">Catalyst and Community</button></div>
+  <div class="tabs2" data-g="cert"><button class="on" data-p="a">Certification paths</button><button data-p="b">Release clock</button><button data-p="c">Catalyst and Community</button></div>
   <div class="pn on" data-g="cert" data-p="a">
-   <p class="sub">Sample consultant. Tap each gate. Every gate raises what this consultant can be staffed on.</p>
-   <div class="gates" id="gates"></div><div class="res no" id="gres"></div>
-   <div class="btns" style="margin-top:12px"><button class="go" id="rg">Reset gates</button></div>
+   <p class="sub">Pick a role and a partner type. Tick each step as it is completed. Every step raises what that person can be staffed on.</p>
+   <span class="lbl" style="margin-top:0">Role</span><div class="chips" id="cpr"></div>
+   <span class="lbl">Partner type</span><div class="chips" id="cpt"></div>
+   <div class="gates" id="cpl" style="margin-top:12px"></div><div class="res no" id="cpres"></div>
+   <div class="btns" style="margin-top:12px"><button class="go" id="cprs">Reset path</button></div>
   </div>
   <div class="pn" data-g="cert" data-p="b">
    <p class="sub">Compare how fast partners are ready after a release. Pick a mode and drag the day.</p>
@@ -324,7 +322,6 @@ details.more[open]>*:not(summary){animation:in .35s ease}
    <p class="sub">Pigment ships fast. Pick a channel that keeps partners current and turns them into advocates.</p>
    <div class="chips" id="ac"></div>
    <div class="two" id="ab"></div>
-   <div class="btns" style="margin-top:12px"><button class="go" id="ars">Reset</button></div>
    <p class="sub" style="margin:12px 0 0">I would align with Customer Success on customer adoption. Partners are how we reach customers at scale.</p>
   </div>
  </div>
@@ -340,7 +337,6 @@ details.more[open]>*:not(summary){animation:in .35s ease}
    <div class="chips" id="ms"></div>
    <div class="chips" id="mr"></div>
    <div class="three" id="mb"></div>
-   <div class="btns" style="margin-top:12px"><button class="go" id="rm">Reset to stage 1</button></div>
   </div>
   <div class="pn" data-g="sell" data-p="b">
    <p class="sub">Add your own request, then tap Triage. Simple rules sort each one: global build, reuse, local, or needs an owner. The same ask from two regions merges.</p>
@@ -364,7 +360,6 @@ details.more[open]>*:not(summary){animation:in .35s ease}
    <div class="three" id="gb"></div>
    <div class="card" style="margin-top:12px"><h3>How I support regional managers</h3><p>A monthly peer review, one shared playbook library, and one escalation path. I own the global standard. They own the local program.</p></div>
    <div class="card" style="margin-top:12px"><h3>One partner, several regions</h3><p>Deloitte works with Pigment across member firms in the US, UK, France, and Germany, per Pigment's March 2026 announcement. That is why the core has to be global and the delivery local.</p></div>
-   <div class="btns" style="margin-top:12px"><button class="go" id="rgl">Reset</button></div>
   </div>
  </div>
  <details class="more"><summary>How AI and sellers fit in</summary>
@@ -379,7 +374,7 @@ details.more[open]>*:not(summary){animation:in .35s ease}
 
 <section id="prove">
  <div class="sh"><span class="big">4</span><div><span class="tag"><b style="background:var(--ok)"></b>Move 4</span><h2>Prove it with revenue</h2>
- <p class="lead">Early signals predict revenue. Tier progress, incentives, and recognition follow verified pipeline, certifications used in live deals, go-lives, and the customer outcomes partners influence. Logo count does not move a partner up.</p></div></div>
+ <p class="lead">Track the early signals that lead to revenue. Tier progress and incentives should follow verified pipeline, certifications used in live deals, and go-lives. Not logo count.</p></div></div>
  <div class="lab">
   <p class="sub">Pick a tier. Move the sliders. Watch the revenue measures respond. Directional model, not Pigment data. Before any dashboard goes live, I agree one definition of sourced versus influenced pipeline with Sales and Alliances.</p>
   <div class="chips" id="st"></div>
@@ -397,30 +392,36 @@ details.more[open]>*:not(summary){animation:in .35s ease}
 <section id="d90">
  <span class="tag"><b style="background:var(--blue)"></b>Where I would start</span>
  <h2>The first 90 days</h2>
- <div class="lab" style="margin-bottom:14px">
-  <h3>How I decide what comes first</h3><p class="sub">Strategy means choosing. Pick what matters most this quarter and the roadmap reorders. Scores are my illustrative judgments.</p>
+ <div class="strip"><b>How I work:</b> get the process right, adapt it to what I learn, then evolve it. The first fix is rarely the final fix, so I ship a small version early, measure it, and improve it.</div>
+ <h3 style="margin:28px 0 10px">Week one: who I would meet, and what I would ask</h3>
+ <div class="grid">
+  <div class="card"><div class="n">YOU</div><p><b>Ask:</b> what does success look like at six months, and how do you want updates? <b>Data:</b> the dashboards you use now.</p></div>
+  <div class="card"><div class="n">ALLIANCES LEADERSHIP</div><p><b>Ask:</b> how do Enablement and Alliances split tiers, access, and onboarding? <b>Data:</b> sourced pipeline and delivery volume by tier.</p></div>
+  <div class="card"><div class="n">REGIONAL MANAGERS, NAMER AND EMEA</div><p><b>Ask:</b> what do you need from a global program, and what stays local? <b>Data:</b> two quarters of regional requests.</p></div>
+  <div class="card"><div class="n">PRODUCT AND PROFESSIONAL SERVICES</div><p><b>Ask:</b> what does partner-ready mean for a release? Where do partners get stuck? <b>Data:</b> the release calendar.</p></div>
+  <div class="card"><div class="n">SALES LEADERS AND SALES OPS</div><p><b>Ask:</b> what does a registered deal change for a seller today? <b>Data:</b> registration rates in CRM.</p></div>
+  <div class="card"><div class="n">FIVE PARTNERS ACROSS TIERS</div><p><b>Ask:</b> what slows you down from signing to first demo to first deal? <b>Data:</b> certified staff counts.</p></div>
+ </div>
+ <div class="lab" style="margin:22px 0 14px">
+  <h3>How I decide what comes first</h3><p class="sub">I cannot do everything first. Pick what matters most this quarter and the order changes. Scores are my own rough judgments.</p>
   <div class="chips" id="pw"></div><div id="pl"></div>
-  <div class="btns" style="margin-top:6px"><button class="go" id="prs">Reset</button></div>
  </div>
  <div class="phs">
   <div class="card"><div class="n">DAYS 1&ndash;30 &middot; LEARN</div><h3>Listen and audit</h3><ul><li>Interview top GSIs and regional partners.</li><li>Shadow NAMER and EMEA Partner Managers.</li><li>Audit LMS completion against delivery quality.</li><li>Map co-sell friction in CRM.</li></ul></div>
-  <div class="card"><div class="n">DAYS 31&ndash;60 &middot; STANDARDIZE</div><h3>Build the base</h3><ul><li>Publish one RACI and the central intake queue.</li><li>Stand up role-based paths and the sandbox demo kit.</li><li>Ship co-sell playbooks and the deal plan.</li></ul></div>
-  <div class="card"><div class="n">DAYS 61&ndash;90 &middot; SCALE</div><h3>Automate and measure</h3><ul><li>Roll out digital-first AI Implementation Certification.</li><li>Deploy AI-assisted inbox and onboarding triage.</li><li>Launch the partner scorecard for executives.</li></ul></div>
+  <div class="card"><div class="n">DAYS 31&ndash;60 &middot; STANDARDIZE</div><h3>Ship a first version</h3><ul><li>Publish one RACI and the central intake queue.</li><li>Stand up role-based paths and the sandbox demo kit.</li><li>Ship co-sell playbooks and the deal plan.</li></ul></div>
+  <div class="card"><div class="n">DAYS 61&ndash;90 &middot; SCALE</div><h3>Measure and improve</h3><ul><li>Pilot the digital-first AI Implementation Certification.</li><li>Deploy AI-assisted inbox and onboarding triage.</li><li>Launch the scorecard, then fix what the first numbers show.</li></ul></div>
  </div>
- <details class="more"><summary>Before I build anything, I would ask</summary>
-  <div class="grid">
-   <div class="card"><div class="n">1</div><p>Which partner tier gets the first push? <b>I need:</b> sourced pipeline and delivery volume by tier.</p></div>
-   <div class="card"><div class="n">2</div><p>What does "partner-ready" mean for a release? <b>I need:</b> the Product release calendar.</p></div>
-   <div class="card"><div class="n">3</div><p>What does a registered deal change for a seller today? <b>I need:</b> registration rates in CRM.</p></div>
-   <div class="card"><div class="n">4</div><p>Which regional requests repeat? <b>I need:</b> two quarters of NAMER and EMEA requests.</p></div>
-   <div class="card"><div class="n">5</div><p>Which number would you take to the CRO? <b>I need:</b> the dashboards you use now.</p></div>
-  </div>
- </details>
+ <h3 style="margin:28px 0 10px">By day 90, you would see</h3>
+ <div class="grid">
+  <div class="card" style="border-top:3px solid var(--ok)"><div class="n" style="color:var(--ok)">1</div><p>One intake queue and one decision table in use, so NAMER and EMEA stop duplicating requests.</p></div>
+  <div class="card" style="border-top:3px solid var(--ok)"><div class="n" style="color:var(--ok)">2</div><p>Role-based certification paths live, with staffing tied to certification and the AI Implementation Certification in pilot.</p></div>
+  <div class="card" style="border-top:3px solid var(--ok)"><div class="n" style="color:var(--ok)">3</div><p>A first partner scorecard in front of leadership: certification, time-to-first-deal, and partner-sourced pipeline, with one agreed definition.</p></div>
+ </div>
 </section>
 
 <section id="why">
  <span class="tag"><b style="background:var(--red)"></b>Why me</span>
- <h2>I have built this system before</h2>
+ <h2>I have built systems like this before</h2>
  <div class="proof">
   <div class="card"><b>30% to 80%</b><p>Salesforce adoption across 9,000+ accounts at State Street, by cutting friction first. Supported 50% revenue growth.</p></div>
   <div class="card"><b>1,800+</b><p>Global GTM users enabled. Led enablement, UX, and platform operations. Cut OpEx by $1.2M.</p></div>
@@ -480,16 +481,18 @@ const AI={'Finance planning':{dims:['Time','Scenario','Entity','Account'],met:['
 'Supply chain':{dims:['Time','SKU family','Location','Supplier'],met:['Demand','Supply capacity','Stockout risk','Inventory cost'],pain:'plans built in separate files, so demand and supply never meet',gain:'one model where demand, supply, and cost move together',ask:'Which products risk a stockout under the new demand scenario?',q:['How many scenarios can you run before the monthly review?','Where does the demand plan leave the planning tool?','What does one late supplier change cost you to re-plan?']}};
 const IL={'Software':'product line, customer segment','Retail':'store, category, channel','Manufacturing':'plant, product family, supplier tier','Financial services':'business unit, product, cost center'};
 const SD={'ERP':'actuals and cost centers','CRM':'pipeline and quota','HRIS':'headcount and roles','Data warehouse':'history and drivers','Spreadsheets':'baseline import and variance check'};
+const RG=H=>{const y=H[0]*H[1]/12;return y==1?'2027':'2027 to '+(2026+y)};
+const HZ=a=>({'1 year':a=='Sales planning'?[4,3]:[12,1],'3 years':[12,3],'5 years':[20,3]}[ST.hz]);
 const MD={'Finance planning':{sd:2,drv:[['Revenue growth per month','%',0,8,3,.5],['Gross margin','%',40,80,62,1],['Opex growth per month','%',0,6,2,.5]],
- f(d){let a=[],b=[],R=0,P=0;for(let m=0;m<12;m++){const r=10*Math.pow(1+d[0]/100,m),c=4*Math.pow(1+d[2]/100,m),p=r*d[1]/100-c;a.push(r);b.push(p);R+=r;P+=p}
-  return{a,b,an:'Revenue ($M)',bn:'Operating profit ($M)',x:['Month 1','Month 12'],k:[['FY revenue','$'+R.toFixed(0)+'M'],['Operating profit','$'+P.toFixed(0)+'M'],['Operating margin',(P/R*100).toFixed(0)+'%']]}}},
+ f(d,H){const N=H[0],per=H[1];let a=[],b=[],R=0,P=0;for(let t=0;t<N;t++){const e=per*t+(per-1)/2,r=10*per*Math.pow(1+d[0]/100,e),c=4*per*Math.pow(1+d[2]/100,e),p=r*d[1]/100-c;a.push(r);b.push(p);R+=r;P+=p}
+  return{a,b,an:'Revenue ($M)',bn:'Operating profit ($M)',k:[['Total revenue, '+RG(H),'$'+R.toFixed(0)+'M'],['Total operating profit','$'+P.toFixed(0)+'M'],['Operating margin',(P/R*100).toFixed(0)+'%']]}}},
 'Sales planning':{sd:15,drv:[['Sales reps today','',20,200,80,5],['Attainment per rep','%',50,120,85,5],['New hires per quarter','',0,30,10,1]],
- f(d){const T=[18,20,22,24];let a=[],S=0,TT=0;for(let q=0;q<4;q++){const rq=d[0]+d[2]*q,ramp=rq-(q?d[2]*.5:0),c=ramp*.25*d[1]/100;a.push(c);S+=c;TT+=T[q]}
-  return{a,b:T,an:'Capacity ($M)',bn:'Quota target ($M)',x:['Q1','Q4'],k:[['Capacity','$'+S.toFixed(0)+'M'],['Quota target','$'+TT+'M'],['Coverage',(S/TT*100).toFixed(0)+'%']]}}},
-'Supply chain':{sd:3,drv:[['Demand growth per month','%',-2,10,3,.5],['Supplier lead time','weeks',1,12,4,1],['Safety stock buffer','%',0,30,10,1]],
- f(d){let a=[],b=[],risk=0,peak=0;const sup=110*(1+d[2]/100)-(d[1]-4)*2;for(let m=0;m<12;m++){const dm=100*Math.pow(1+d[0]/100,m);a.push(dm);b.push(sup);if(dm>sup){risk++;peak=Math.max(peak,dm-sup)}}
-  return{a,b,an:'Demand (units)',bn:'Supply capacity (units)',x:['Month 1','Month 12'],k:[['Months at risk',risk+' of 12'],['Peak gap',peak.toFixed(0)+' units'],['Supply capacity',sup.toFixed(0)+' units']]}}}};
-const ST={name:'',txt:'',ind:'Software',area:'Finance planning',manual:false,src:new Set(['ERP','Spreadsheets']),sc:'Base',sig:null,built:null};
+ f(d,H){const N=H[0];let a=[],b=[],S=0,TT=0;for(let q=0;q<N;q++){const rq=d[0]+d[2]*q,ramp=rq-(q?d[2]*.5:0),c=ramp*.25*d[1]/100,tg=18+2*q;a.push(c);b.push(tg);S+=c;TT+=tg}
+  return{a,b,an:'Capacity ($M)',bn:'Quota target ($M)',k:[['Total capacity, '+RG(H),'$'+S.toFixed(0)+'M'],['Total quota target','$'+TT.toFixed(0)+'M'],['Coverage',(S/TT*100).toFixed(0)+'%']]}}},
+'Supply chain':{sd:3,drv:[['Demand growth per month','%',-2,10,3,.5],['Supplier lead time','weeks',1,12,4,1],['Safety stock buffer','%',0,30,10,1],['Capacity added per quarter','%',0,10,2,.5]],
+ f(d,H){const N=H[0],per=H[1];let a=[],b=[],risk=0,peak=0;const s0=110*(1+d[2]/100)-(d[1]-4)*2;for(let t=0;t<N;t++){const e=per*t+(per-1)/2,dm=100*Math.pow(1+d[0]/100,e),sp=s0*Math.pow(1+d[3]/100,per*t/3);a.push(dm);b.push(sp);if(dm>sp){risk+=per;peak=Math.max(peak,dm-sp)}}
+  return{a,b,an:'Demand (units per month)',bn:'Supply capacity (units per month)',k:[['Months at risk, '+RG(H),risk+' of '+N*per],['Peak gap',peak.toFixed(0)+' units per month'],['Supply capacity at the end',b[N-1].toFixed(0)+' units per month']]}}}};
+const ST={name:'',txt:'',ind:'Software',area:'Finance planning',manual:false,src:new Set(['ERP','Spreadsheets']),sc:'Base',hz:'1 year',sig:null,built:null};
 let DV={};const dv=a=>DV[a]||(DV[a]=MD[a].drv.map(x=>x[4]));
 const kre=k=>new RegExp('\\b'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
 function readText(){const t=ST.txt.toLowerCase(),hit={};let best=null,bs=0;
@@ -503,16 +506,42 @@ function readText(){const t=ST.txt.toLowerCase(),hit={};let best=null,bs=0;
 const tags=(a,c)=>a.map(x=>`<span class="tag2 ${c||''}">${esc(x)}</span>`).join('');
 const multi=(el,items,set)=>{$(el).innerHTML=items.map(i=>`<button class="chip ${set.has(i)?'on':''}" data-v="${i}">${i}</button>`).join('')};
 function buildSliders(){const a=ST.area,d=dv(a);$('#dsl').innerHTML=MD[a].drv.map((x,i)=>`<label class="sl"><span>${x[0]}: <b id="dsv${i}"></b></span><input type="range" data-i="${i}" min="${x[2]}" max="${x[3]}" step="${x[5]}" value="${d[i]}" aria-label="${x[0]}"></label>`).join('');ST.built=a}
-function chart(m){const a=m.a,b=m.b,W=600,H=200,P=30,all=[...a,...b],mn=Math.min(0,...all),mx=Math.max(...all)*1.1||1;
- const X=i=>P+i*(W-2*P)/(a.length-1),Y=v=>H-P-(v-mn)/(mx-mn)*(H-2*P),pl=s=>s.map((v,i)=>X(i).toFixed(1)+','+Y(v).toFixed(1)).join(' ');
- let g='';for(let k=0;k<=4;k++){const y=P+k*(H-2*P)/4;g+=`<line x1="${P}" x2="${W-P}" y1="${y}" y2="${y}" stroke="var(--line)"/>`}
- return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${m.an} and ${m.bn}">${g}<polyline points="${pl(a)}" fill="none" stroke="var(--blue)" stroke-width="3.5" stroke-linejoin="round"/><polyline points="${pl(b)}" fill="none" stroke="var(--red)" stroke-width="3.5" stroke-linejoin="round"/><text x="${P}" y="${H-8}" font-size="12" fill="var(--mute)">${m.x[0]}</text><text x="${W-P}" y="${H-8}" font-size="12" text-anchor="end" fill="var(--mute)">${m.x[1]}</text></svg><div class="leg"><span><i style="background:var(--blue)"></i>${m.an}</span><span><i style="background:var(--red)"></i>${m.bn}</span></div>`}
-function drawModel(){const a=ST.area,def=MD[a],d=dv(a).slice(),delta={Base:0,Upside:def.sd,Downside:-def.sd}[ST.sc];
+const MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const META={'Finance planning':{u:{pre:'$',suf:'M',dec:1},gap:null,note:'Revenue grows each period at the rate you set. Operating profit is revenue times gross margin, minus operating cost.'},
+'Sales planning':{u:{pre:'$',suf:'M',dec:1},gap:{label:'Shortfall',risk:(a,b)=>b-a},note:'Capacity is ramped reps times attainment. Where it falls short of the quota target, the shaded area is the gap.'},
+'Supply chain':{u:{pre:'',suf:' units',dec:0},gap:{label:'Stockout risk',risk:(a,b)=>a-b},note:'Demand grows each month and capacity grows each quarter. Where demand passes capacity, the shaded area is stockout risk.'}};
+function metaFor(a,H){const N=H[0],per=H[1],mon=a!='Sales planning'&&per==1,xl=[],xs=[],xf=[];
+ for(let t=0;t<N;t++){if(mon){xl.push(MO[t]);xs.push(t==0?'2027':'');xf.push(MO[t]+' 2027')}else{const y=2027+Math.floor(t/4),q=t%4+1;xl.push(N>12&&q!=1?'':'Q'+q);xs.push(q==1?String(y):'');xf.push('Q'+q+' '+y)}}
+ const yrs=N*per/12,xt=mon?'Month, 2027':(yrs==1?'Quarter, 2027':'Quarter, 2027 to '+(2026+yrs));
+ const yt=a=='Finance planning'?(mon?'$ millions per month':'$ millions per quarter'):a=='Sales planning'?'$ millions per quarter':'Units per month';
+ return Object.assign({xl,xs,xf,xt,yt},META[a])}
+function niceTicks(lo,hi){const span=(hi-lo)||1,raw=span/5,p=Math.pow(10,Math.floor(Math.log10(raw))),f=raw/p,st=(f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*p,a=Math.floor(lo/st)*st,b=Math.ceil(hi/st)*st,t=[];for(let v=a;v<=b+st/2;v+=st)t.push(+v.toFixed(6));return t}
+const fv=(m,v)=>m.u.pre+v.toFixed(m.u.dec)+m.u.suf;
+function tipText(m,base,i){let t=`<b>${m.xf[i]}</b> &nbsp; <span style="color:var(--blue)">${m.an}: <b>${fv(m,m.a[i])}</b></span> &nbsp; <span style="color:var(--red)">${m.bn}: <b>${fv(m,m.b[i])}</b></span>`;
+ if(m.gap){const g=m.gap.risk(m.a[i],m.b[i]);t+=g>0?` &nbsp; <b>${m.gap.label}: ${fv(m,g)}</b>`:` &nbsp; <span style="color:var(--ok)"><b>No ${m.gap.label.toLowerCase()}</b></span>`}
+ if(base)t+=` &nbsp; <span style="color:var(--mute)">Base case ${m.an.split(' (')[0].toLowerCase()}: ${fv(m,base.a[i])}</span>`;return t}
+function chart(m,base){const n=m.a.length,W=560,H=340,L=62,R=18,T=14,B=68,all=[...m.a,...m.b,...(base?base.a:[])],tk=niceTicks(Math.min(0,...all),Math.max(...all)),mn=tk[0],mx=tk[tk.length-1];
+ const X=i=>L+i*(W-L-R)/(n-1),Y=v=>H-B-(v-mn)/(mx-mn)*(H-B-T),pl=a=>a.map((v,i)=>X(i).toFixed(1)+','+Y(v).toFixed(1)).join(' '),base0=Y(Math.max(mn,0));
+ const tl=v=>m.u.pre+(Number.isInteger(v)?v:v.toFixed(1))+(m.u.suf==='M'?'M':'');
+ let g='';tk.forEach(v=>{const y=Y(v);g+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="${v===0?'var(--mute)':'var(--line)'}" ${v===0?'stroke-width="1.5"':''}/><text x="${L-8}" y="${y+4}" font-size="12" text-anchor="end" fill="var(--mute)">${tl(v)}</text>`});
+ let x='';m.xl.forEach((l,i)=>{if(l)x+=`<text x="${X(i)}" y="${H-B+18}" font-size="12" text-anchor="middle" fill="var(--mute)">${l}</text>`;if(m.xs[i])x+=`<text x="${X(i)}" y="${H-B+33}" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--ink)">${m.xs[i]}</text>`});
+ let gap='';if(m.gap){for(let i=0;i<n-1;i++){const d0=m.gap.risk(m.a[i],m.b[i]),d1=m.gap.risk(m.a[i+1],m.b[i+1]);if(d0<=0&&d1<=0)continue;const x0=X(i),x1=X(i+1),a0=Y(m.a[i]),a1=Y(m.a[i+1]),b0=Y(m.b[i]),b1=Y(m.b[i+1]),fl='fill="rgba(244,79,119,.2)"';
+  if(d0>0&&d1>0)gap+=`<polygon points="${x0},${a0} ${x1},${a1} ${x1},${b1} ${x0},${b0}" ${fl}/>`;else{const t=d0/(d0-d1),xc=x0+(x1-x0)*t,yc=a0+(a1-a0)*t;gap+=d0>0?`<polygon points="${x0},${a0} ${xc},${yc} ${x0},${b0}" ${fl}/>`:`<polygon points="${xc},${yc} ${x1},${a1} ${x1},${b1}" ${fl}/>`}}}
+ const w=(W-L-R)/(n-1);let hit='';for(let i=0;i<n;i++)hit+=`<rect data-i="${i}" x="${X(i)-w/2}" y="${T}" width="${w}" height="${H-B-T}" fill="transparent" style="cursor:pointer"/>`;
+ const r0=n>12?3:4,dots=(a,c)=>a.map((v,i)=>`<circle data-d="${i}" data-r="${r0}" cx="${X(i)}" cy="${Y(v)}" r="${r0}" fill="${c}" stroke="#fff" stroke-width="2"/>`).join('');
+ const svg=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${m.an} and ${m.bn}, ${m.xt}"><defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--blue);stop-opacity:.22"/><stop offset="1" style="stop-color:var(--blue);stop-opacity:0"/></linearGradient></defs>${g}${gap}<polygon points="${X(0)},${base0} ${pl(m.a)} ${X(n-1)},${base0}" fill="url(#ag)"/>${base?`<polyline points="${pl(base.a)}" fill="none" stroke="var(--mute)" stroke-width="2" stroke-dasharray="6 5"/>`:''}<polyline points="${pl(m.b)}" fill="none" stroke="var(--red)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><polyline points="${pl(m.a)}" fill="none" stroke="var(--blue)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><line id="dgl" x1="0" x2="0" y1="${T}" y2="${H-B}" stroke="var(--ink)" stroke-width="1" stroke-dasharray="3 3" opacity=".5"/>${dots(m.b,'var(--red)')}${dots(m.a,'var(--blue)')}${x}<text x="${(L+W-R)/2}" y="${H-8}" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--ink)">${m.xt}</text><text transform="rotate(-90)" x="${-(T+H-B)/2}" y="15" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--ink)">${m.yt}</text>${hit}</svg>`;
+ const leg=`<div class="leg"><span><i style="background:var(--blue)"></i>${m.an}</span><span><i style="background:var(--red)"></i>${m.bn}</span>${base?'<span><i class="dash"></i>Base case</span>':''}${m.gap?`<span><i style="background:rgba(244,79,119,.35)"></i>${m.gap.label}</span>`:''}</div>`;
+ ST.cur={m,base,X};return leg+'<div class="tip" id="dtip"></div>'+svg+`<p class="gnote">${m.note} Tap or hover the chart for exact values.</p>`}
+function setHi(i){const c=ST.cur;if(!c)return;ST.hi=i;const l=$('#dgl');if(l){l.setAttribute('x1',c.X(i));l.setAttribute('x2',c.X(i))}document.querySelectorAll('#dch circle[data-d]').forEach(e=>e.setAttribute('r',+e.dataset.d===i?7:+e.dataset.r));const t=$('#dtip');if(t)t.innerHTML=tipText(c.m,c.base,i)}
+function drawModel(){const a=ST.area,def=MD[a],H=HZ(a),d=dv(a).slice(),delta={Base:0,Upside:def.sd,Downside:-def.sd}[ST.sc],d0=dv(a).slice();
  d[0]=Math.min(def.drv[0][3]+def.sd,Math.max(def.drv[0][2]-def.sd,d[0]+delta));
  dv(a).forEach((v,i)=>{const e=$('#dsv'+i);if(e)e.textContent=v+def.drv[i][1]});
- const m=def.f(d);$('#dch').innerHTML=chart(m);$('#dk').innerHTML=m.k.map(k=>`<div class="m"><b>${k[1]}</b><span>${k[0]}</span></div>`).join('')}
+ const M=metaFor(a,H),m=Object.assign(def.f(d,H),M),base=ST.sc==='Base'?null:Object.assign(def.f(d0,H),M);
+ $('#dch').innerHTML=chart(m,base);const n=m.a.length;setHi(ST.hi===undefined?n-1:Math.min(ST.hi,n-1));
+ $('#dk').innerHTML=m.k.map(k=>`<div class="m"><b>${k[1]}</b><span>${k[0]}</span></div>`).join('')}
+const hv=e=>{const r=e.target.closest('[data-i]');if(r)setHi(+r.dataset.i)};$('#dch').onmousemove=hv;$('#dch').onclick=hv;
 function drawStudio(){const S=ST,a=S.area,A=AI[a],sig=S.sig,nm=S.name.trim(),w=S.txt.trim();
- chips('#di',IN,S.ind);chips('#da',AR,a);multi('#dsrc',SR,S.src);chips('#dsc',['Base','Upside','Downside'],S.sc);
+ chips('#di',IN,S.ind);chips('#da',AR,a);multi('#dsrc',SR,S.src);chips('#dsc',['Base','Upside','Downside'],S.sc);chips('#dhz',['1 year','3 years','5 years'],S.hz);
  $('#dex').innerHTML=EX.map((x,i)=>`<button class="chip ex" data-v="${i}">Try: ${esc(x.slice(0,34))}...</button>`).join('');
  $('#dauto').textContent=(!S.manual&&sig&&sig.found)?'(auto-selected from your words)':'';
  $('#dsig').innerHTML=sig&&w?`<span class="lbl" style="margin-top:0">What I read</span>${sig.hit.length?'Matched '+tags(sig.hit)+' ':'No planning keywords matched. '}${sig.pains.length?'Pain points '+tags(sig.pains,'p'):''}${sig.nums.length?' Numbers applied '+tags(sig.nums,'n'):''}`:'<span class="cap">Type a use case or tap an example. The studio reads keywords, pain points, and numbers.</span>';
@@ -524,41 +553,28 @@ function drawStudio(){const S=ST,a=S.area,A=AI[a],sig=S.sig,nm=S.name.trim(),w=S
  if(S.built!=a)buildSliders();drawModel()}
 on('#di',v=>{ST.ind=v;drawStudio()});
 on('#da',v=>{ST.area=v;ST.manual=true;ST.built=null;drawStudio()});
-on('#dsc',v=>{ST.sc=v;drawStudio()});
+on('#dsc',v=>{ST.sc=v;drawStudio()});on('#dhz',v=>{ST.hz=v;ST.hi=undefined;drawStudio()});
 $('#dsrc').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;ST.src.has(b.dataset.v)?ST.src.delete(b.dataset.v):ST.src.add(b.dataset.v);drawStudio()};
 $('#dex').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;ST.txt=EX[+b.dataset.v];$('#dg').value=ST.txt;ST.manual=false;readText();drawStudio()};
 $('#dn').oninput=e=>{ST.name=e.target.value;drawStudio()};
 $('#dg').oninput=e=>{ST.txt=e.target.value;ST.manual=false;readText();drawStudio()};
 $('#dsl').oninput=e=>{const i=e.target.dataset.i;if(i===undefined)return;dv(ST.area)[+i]=+e.target.value;drawModel()};
-$('#drs').onclick=()=>{Object.assign(ST,{name:'',txt:'',ind:'Software',area:'Finance planning',manual:false,src:new Set(['ERP','Spreadsheets']),sc:'Base',sig:null,built:null});DV={};$('#dn').value='';$('#dg').value='';drawStudio()};
+$('#drs').onclick=()=>{Object.assign(ST,{name:'',txt:'',ind:'Software',area:'Finance planning',manual:false,src:new Set(['ERP','Spreadsheets']),sc:'Base',hz:'1 year',hi:undefined,sig:null,built:null});DV={};$('#dn').value='';$('#dg').value='';drawStudio()};
 drawStudio();
 
-/* Ramp */
-const RR={'Partner AE':[['Finish the seller micro-path in five-minute modules','Shadow two Pigment-led discovery calls'],['Run a joint discovery call with a Pigment AE','Register the first deal'],['Co-present a proposal','Own a mutual action plan']],
-'Pre-Sales':[['Pass demo certification in the sandbox','Learn the sample data sets'],['Run a tailored demo with a Pigment SE','Pass the scoping assessment'],['Lead a partner-run demo solo','Write a scoping doc, reviewed by Pigment']],
-'Modeler':[['Complete Stencil foundations','Finish a Modeler Agent sandbox build'],['Pass the Frames sandbox build','Shadow a live project'],['Pass the build review','Get staffed on a live project']]};
-const TY={'Boutique advisory':{base:90,a:'Pick one repeatable Pigment offer',z:'Publish a case study with the first customer'},
-'Regional SI':{base:120,a:'Map regional accounts and language needs',z:'Stand up a regional delivery pod'},
-'Global SI':{base:150,a:'Name a program lead and a global account owner',z:'Stand up a delivery pod of certified modelers'},
-'Reseller':{base:100,a:'Learn deal registration and the order process',z:'Close a first deal with Pigment support'},
-'Tech partner':{base:130,a:'Complete the integration certification',z:'Launch one joint customer solution'}};
-let rt='Boutique advisory',rr='Partner AE',rp='New to Pigment',rd=new Set();
-function rItems(){const r=RR[rr],t=TY[rt];return[[...r[0],t.a],[...r[1]],[...r[2],t.z]]}
-function drawR(){chips('#rt',Object.keys(TY),rt);chips('#rr',Object.keys(RR),rr);chips('#rsp',['New to Pigment','Has certified staff'],rp);const it=rItems();let k=0,i=0,tot=0,h='';
- it.forEach((ph,p)=>ph.forEach(x=>{const id=rt+rr+(i++),d=rd.has(id);tot++;if(d)k++;h+=`<button class="tick ${d?'d':''}" data-v="${id}"><i>${d?'\u2713':''}</i><span><small>Day ${[30,60,90][p]}</small>${x}</span></button>`}));
- $('#rl').innerHTML=h;const done=[...rd].filter(x=>x.startsWith(rt+rr)).length;
- $('#rd').textContent=Math.round(TY[rt].base*(rp=='Has certified staff'?.8:1)-3*done)+' days';const fl=it.flat(),nx=fl.find((x,j)=>!rd.has(rt+rr+j));$('#rnx').textContent=nx?'Next up: '+nx:'All steps done. Ready for the first deal.';$('#rb').style.width=(done/tot*100)+'%';$('#rc').textContent=done+' of '+tot+' done'}
-on('#rt',v=>{rt=v;drawR()});on('#rsp',v=>{rp=v;drawR()});on('#rr',v=>{rr=v;drawR()});
-$('#rl').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;rd.has(b.dataset.v)?rd.delete(b.dataset.v):rd.add(b.dataset.v);drawR()};
-$('#rrs').onclick=()=>{rd=new Set();rt='Boutique advisory';rr='Partner AE';rp='New to Pigment';drawR()};drawR();
-
-/* Gates and clock */
-const GT=['Foundations micro-cert','Stencil method assessment','Modeler Agent sandbox build','Frames sandbox build','Pigment review of a live-style build'];
-let gs=GT.map(()=>false);
-function drawG(){$('#gates').innerHTML=GT.map((g,i)=>`<button class="g ${gs[i]?'d':''}" data-i="${i}"><i>${gs[i]?'\u2713':''}</i>${g}</button>`).join('');
- const left=gs.filter(x=>!x).length,r=$('#gres');r.className='res '+(left?'no':'yes');const dn=5-left;r.textContent=['Learning only. Not yet staffable.','Learning only. Not yet staffable.','Can shadow a live project.','Can shadow a live project.','Can staff a live project with Pigment review.','Can lead live Pigment projects.'][dn]+' ('+dn+' of 5 gates)'}
-$('#gates').onclick=e=>{const b=e.target.closest('button');if(b){gs[+b.dataset.i]=!gs[+b.dataset.i];drawG()}};
-$('#rg').onclick=()=>{gs=GT.map(()=>false);drawG()};drawG();
+/* Certification paths */
+const CPR={'Partner seller':{s:['Positioning and discovery micro-cert (under an hour)','Deal registration and co-sell rules','Tailored pitch practice in the Demo Studio','Reviewed by a Pigment partner manager'],L:['Learning only. Not yet cleared to co-sell.','Learning only. Not yet cleared to co-sell.','Can join co-sell calls.','Can lead discovery with a Pigment AE.','Cleared to co-sell and register deals.']},
+'Pre-sales consultant':{s:['Foundations micro-cert','Demo certification in the sandbox','Scoping assessment','Led a demo, reviewed by a Pigment SE'],L:['Learning only.','Learning only.','Can shadow partner demos.','Can run demos with a Pigment SE.','Can lead partner demos on their own.']},
+'Implementation consultant':{s:['Foundations micro-cert','Stencil method assessment','Modeler Agent sandbox build','Frames sandbox build','Pigment review of a live-style build'],L:['Learning only. Not yet staffable.','Learning only. Not yet staffable.','Can shadow a live project.','Can shadow a live project.','Can staff a live project with Pigment review.','Can lead live Pigment projects.']}};
+const CPT={'Boutique advisory':'Pick one repeatable Pigment offer','Regional SI':'Map regional accounts and language needs','Global SI':'Name a program lead and a global account owner','Reseller':'Learn deal registration and the order process','Tech partner':'Complete the integration certification'};
+let cpr='Implementation consultant',cpt='Global SI',cpd=new Set();
+function drawCP(){chips('#cpr',Object.keys(CPR),cpr);chips('#cpt',Object.keys(CPT),cpt);const R=CPR[cpr],st=[...R.s.map((x,i)=>[x,'Step '+(i+1)]),[CPT[cpt],'Partner setup']];
+ $('#cpl').innerHTML=st.map((x,i)=>{const id=cpr+'|'+cpt+'|'+i,d=cpd.has(id);return `<button class="g ${d?'d':''}" data-v="${id}"><i>${d?'\u2713':''}</i><span><small>${x[1]}</small>${x[0]}</span></button>`}).join('');
+ const n=R.s.filter((x,i)=>cpd.has(cpr+'|'+cpt+'|'+i)).length,r=$('#cpres');r.className='res '+(n==R.s.length?'yes':'no');r.textContent=R.L[n]+' ('+n+' of '+R.s.length+' steps)'}
+on('#cpr',v=>{cpr=v;drawCP()});on('#cpt',v=>{cpt=v;drawCP()});
+$('#cpl').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;cpd.has(b.dataset.v)?cpd.delete(b.dataset.v):cpd.add(b.dataset.v);drawCP()};
+$('#cprs').onclick=()=>{cpd=new Set();cpr='Implementation consultant';cpt='Global SI';drawCP()};drawCP();
+/* Clock */
 const CMS={'Ad hoc today':[[-5,'Product tells Enablement what ships'],[0,'Release ships'],[14,'Partners hear informally'],[45,'Certification module live. Partners ready'],[90,'First builds reviewed']],
 'With the program':[[-30,'Product briefs Enablement on what ships'],[-21,'Sandbox and sample builds ready'],[-14,'Partner preview and draft certification module'],[0,'Release ships. Partner release notes go out'],[7,'Certification module live. Partners ready'],[30,'First certified builds reviewed against Stencil']]};
 let cmode='With the program';
@@ -583,7 +599,7 @@ let mrole='AE';
 let ms='1 Account map';
 function drawM(){chips('#ms',Object.keys(MS),ms);chips('#mr',['AE','SE','BDR','Partner Sales Manager'],mrole);const m=MS[ms];
  $('#mb').innerHTML=`<div class="box"><b>Who owns it</b>${m[0]}</div><div class="box"><b>Rule of engagement</b>${m[1]}</div><div class="box"><b>Plan milestone and CRM record</b>${m[2]}.<br>CRM: ${m[3]}.</div><div class="box"><b>What the ${mrole} does</b>${MR[ms][mrole]}</div>`}
-on('#ms',v=>{ms=v;drawM()});on('#mr',v=>{mrole=v;drawM()});$('#rm').onclick=()=>{ms='1 Account map';mrole='AE';drawM()};drawM();
+on('#ms',v=>{ms=v;drawM()});on('#mr',v=>{mrole=v;drawM()});drawM();
 
 /* Intake */
 const R0=[['NAMER','AI certification content for consultants'],['EMEA','AI certification content, French and German'],['NAMER','Custom demo deck for one reseller'],['EMEA','Partner onboarding checklist update'],['NAMER','Request for a one-off webinar']];
@@ -618,7 +634,7 @@ const AC={'Pigment Community':['Partners answer builder questions and bring cust
 let ac='Pigment Community';
 function drawA(){chips('#ac',Object.keys(AC),ac);const a=AC[ac];
  $('#ab').innerHTML=`<div class="box"><b>What I would do</b>${a[0]}</div><div class="box"><b>What I would measure</b>${a[1]}</div>`}
-on('#ac',v=>{ac=v;drawA()});$('#ars').onclick=()=>{ac='Pigment Community';drawA()};drawA();
+on('#ac',v=>{ac=v;drawA()});drawA();
 
 /* Global and local */
 const GL={'Certification':['One standard, one pass bar, one badge.','Local examples, language, and time-zone sessions.','US case studies and GSI-heavy tracks.','Delivery in local languages where partners need it, with local examples.'],
@@ -630,14 +646,14 @@ const GL={'Certification':['One standard, one pass bar, one badge.','Local examp
 let gi='Certification',gr='NAMER';
 function drawGl(){chips('#gi',Object.keys(GL),gi);chips('#gr',['NAMER','EMEA'],gr);const g=GL[gi];
  $('#gb').innerHTML=`<div class="box"><b>Global core</b>${g[0]}</div><div class="box"><b>Local flex</b>${g[1]}</div><div class="box"><b>In ${gr}</b>${gr=='NAMER'?g[2]:g[3]}</div>`}
-on('#gi',v=>{gi=v;drawGl()});on('#gr',v=>{gr=v;drawGl()});$('#rgl').onclick=()=>{gi='Certification';gr='NAMER';drawGl()};drawGl();
+on('#gi',v=>{gi=v;drawGl()});on('#gr',v=>{gr=v;drawGl()});drawGl();
 
 /* Roadmap */
 const RMP=[['AI Implementation Certification, digital-first',5,3,4],['Deal registration and co-sell triggers in CRM',5,4,5],['Central intake queue and RACI',3,5,5],['Release-to-partner-ready briefs',4,4,4],['Sandbox demo kit for partners',4,3,4],['Executive partner scorecard',4,3,3],['Use-case plays: consolidation, supply chain planning',4,2,3]];
 const WT={'Revenue first':[3,1,1],'Fastest to ship':[1,3,1],'Widest reach':[1,1,3]};let wt='Revenue first';
 function drawRm(){chips('#pw',Object.keys(WT),wt);const w=WT[wt],sc=RMP.map(r=>[r[0],r[1]*w[0]+r[2]*w[1]+r[3]*w[2]]).sort((a,b)=>b[1]-a[1]),mx=sc[0][1];
  $('#pl').innerHTML=sc.map((r,i)=>`<div class="rk"><b>${i+1}</b><span>${r[0]}</span><div class="bar2"><b style="width:${r[1]/mx*100}%"></b></div></div>`).join('')}
-on('#pw',v=>{wt=v;drawRm()});$('#prs').onclick=()=>{wt='Revenue first';drawRm()};drawRm();
+on('#pw',v=>{wt=v;drawRm()});drawRm();
 
 /* v5 behaviour */
 document.documentElement.classList.add('js');
